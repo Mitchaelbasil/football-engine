@@ -1,8 +1,8 @@
 # Kaggle GPU job (generated per run by kaggle_voices.py --long): 0008 long-form voice test with VoxCPM2.
-# __CFG__ = long_script.json, __REF_B64__ = the locked narrator reference (0008/voice/narrator_ref.flac).
+# __CFG__ = long_script.json, __REF_URL__ = raw GitHub URL of the locked narrator reference (0008/voice/narrator_ref.flac).
 # Production rule: one take per paragraph; Whisper checks it; retake (up to max_takes) only if the match < retake_below.
 # Then drift checks per paragraph against the reference: speaker similarity (WavLM x-vector), median pitch, words/s.
-import base64
+import urllib.request
 import json
 import os
 import subprocess
@@ -11,7 +11,7 @@ import time
 import traceback
 
 CFG = __CFG__
-REF_B64 = "__REF_B64__"
+REF_URL = "__REF_URL__"
 REF_TEXT = "Every great career has a beginning. Most of them start in small places, on quiet nights, when nobody in the stands is watching closely."
 OUT = "/kaggle/working/out"
 TMP = "/tmp/vt"
@@ -19,7 +19,7 @@ os.makedirs(OUT, exist_ok=True)
 os.makedirs(TMP, exist_ok=True)
 CFG["ref_text"] = REF_TEXT
 json.dump(CFG, open(f"{TMP}/cfg.json", "w"))
-open(f"{TMP}/ref.flac", "wb").write(base64.b64decode(REF_B64))
+urllib.request.urlretrieve(REF_URL, f"{TMP}/ref.flac")
 t0 = time.time()
 
 

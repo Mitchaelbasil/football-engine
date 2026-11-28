@@ -35,11 +35,12 @@ def main():
     user = os.environ.get("KAGGLE_USER", "mitchaelbasil")
     work = Path(tempfile.mkdtemp(prefix="kv_"))
     if a.long:
-        import base64
+        # the kernel downloads the reference itself (a big embedded file makes Kaggle reject the push)
         kid = f"{user}/{SLUG}-long"
         cfg = json.loads((HERE / "long_script.json").read_text())
-        ref = base64.b64encode((HERE.parent / "voice" / "narrator_ref.flac").read_bytes()).decode()
-        code = (HERE / "kernel_long.py").read_text().replace("__CFG__", json.dumps(cfg)).replace("__REF_B64__", ref)
+        repo, sha = os.environ.get("GITHUB_REPOSITORY", "Mitchaelbasil/football-engine"), os.environ.get("GITHUB_SHA", "main")
+        ref = f"https://raw.githubusercontent.com/{repo}/{sha}/0008/voice/narrator_ref.flac"
+        code = (HERE / "kernel_long.py").read_text().replace("__CFG__", json.dumps(cfg)).replace("__REF_URL__", ref)
         want = ("voxcpm_long.wav",)
     else:
         kid = f"{user}/{SLUG}"
