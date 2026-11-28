@@ -1,0 +1,24 @@
+{
+  "note": "0008 narrator blind test, 28 Nov 2026. Same text for every engine. Numbers are written as words so no engine is tripped by digits.",
+  "desc": "Deep, warm male documentary narrator in his 40s. Calm but gripping, slight rasp, measured pace, leans in on the reveals. British-neutral accent.",
+  "ref_text": "Every great career has a beginning. Most of them start in small places, on quiet nights, when nobody in the stands is watching closely.",
+  "paragraphs": [
+    "Nobody in the history of football has ever scored one thousand official goals. Not Pelé. Not Romário. Both of them claimed it, but they counted friendlies and exhibition games.",
+    "Cristiano Ronaldo wants the real thing. Every goal on his count came in an official match, for club or country.",
+    "And here's what makes it strange. He's doing it in his forties, at an age when most strikers have retired, been forgotten, or moved into television.",
+    "So how did a skinny kid from Madeira end up chasing a number nobody has ever reached? To understand that, we have to go back to the very first one.",
+    "Lisbon. October, two thousand and two. Ronaldo is seventeen years old. Against Moreirense, he picks up the ball near halfway, bursts between two defenders, and buries it. Then, deep in injury time, he heads in a second.",
+    "Two down. Nine hundred and ninety-eight to go."
+  ],
+  "sources": [
+    "Pele and Romario counted friendlies; 1,000 official goals never reached: https://global.espn.com/football/story/_/id/46751020/cristiano-ronaldo-goal-tracker-road-1000-career-goals",
+    "First goals 7 Oct 2002, Sporting 3-0 Moreirense, 34' solo run + 90+5' header, age 17: https://www.messivsronaldo.app/match-histories/ronaldo-match-history/2002-10-07-moreirense/",
+    "Run from near the centre circle between two Moreirense players: https://www.planetfootball.com/nostalgia/the-day-cristiano-ronaldo-declared-his-greatness-with-two-pure-cr7-goals-sporting",
+    "Aged 41 and still chasing 1,000 (985 in early Nov 2026): https://www.modernghana.com/sports/1542415/cristiano-ronaldo-top-iconic-moments-from-his.amp"
+  ],
+  "gap_s": 0.55,
+  "takes": 3,
+  "design_seeds": [11, 22, 33],
+  "kokoro_voice": "am_eric:0.7+af_heart:0.3",
+  "kokoro_speed": 1.0
+}

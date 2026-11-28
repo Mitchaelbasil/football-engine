@@ -1,0 +1,280 @@
+pip qwen-tts -> ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.
+diffusers 0.42.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.
+
+pip --no-deps voxcpm==2.0.3 -> 
+pip einops inflect wetext regex pydantic safetensors librosa soundfile num2words -> voxcpm 2.0.3 requires addict, which is not installed.
+voxcpm 2.0.3 requires argbind, which is not installed.
+voxcpm 2.0.3 requires funasr, which is not installed.
+voxcpm 2.0.3 requires modelscope>=1.22.0, which is not installed.
+voxcpm 2.0.3 requires spaces, which is not installed.
+voxcpm 2.0.3 requires datasets<4,>=3, but you have datasets 4.8.5 which is incompatible.
+
+import qwen_tts ok
+import voxcpm ok
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795890301.296013       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+device Tesla T4
+`torch_dtype` is deprecated! Use `dtype` instead!
+Device set to use cuda:0
+--- w_qwen design rc=0 (228s)
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+design 0 9.04
+design 1 8.32
+design 2 11.2
+
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795890323.752556     188 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+/bin/sh: 1: sox: not found
+WARNING:sox:SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]
+Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  8.00it/s]
+Fetching 4 files:  75%|███████▌  | 3/4 [00:01<00:00,  1.98it/s]
+Fetching 4 files: 100%|██████████| 4/4 [00:01<00:00,  2.85it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+
+`return_token_timestamps` is deprecated for WhisperFeatureExtractor and will be removed in Transformers v5. Use `return_attention_mask` instead, as the number of frames can be inferred from it.
+Using custom `forced_decoder_ids` from the (generation) config. This is deprecated in favor of the `task` and `language` flags/config options.
+qwen designs [{"i": 0, "match": 1.0, "dur": 9.04, "f0": 95.8, "heard": "Every great career has a beginning. Most of them start in small places on quiet nights, when nobody in the stands is watching closely."}, {"i": 1, "match": 1.0, "dur": 8.32, "f0": 92.8, "heard": "Every great career has a beginning. Most of them start in small places on quiet nights when nobody in the stands is watching closely."}, {"i": 2, "match": 1.0, "dur": 11.2, "f0": 91.5, "heard": "Every great career has a beginning. Most of them start in small places, on quiet nights, when nobody in the stands is watching closely."}]
+--- w_qwen gen /tmp/vt/qwen_design_0.wav rc=0 (658s)
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+take 0 0 10.88
+take 0 1 11.52
+take 0 2 12.08
+take 1 0 7.76
+take 1 1 7.36
+take 1 2 7.76
+take 2 0 8.64
+take 2 1 8.56
+take 2 2 8.88
+take 3 0 8.64
+take 3 1 8.0
+take 3 2 8.8
+take 4 0 14.24
+take 4 1 14.24
+take 4 2 15.04
+take 5 0 3.52
+take 5 1 3.2
+take 5 2 3.44
+
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795890454.853280     279 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+/bin/sh: 1: sox: not found
+WARNING:sox:SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]
+Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  6.92it/s]
+Fetching 4 files:  75%|███████▌  | 3/4 [00:01<00:00,  1.79it/s]
+Fetching 4 files: 100%|██████████| 4/4 [00:01<00:00,  2.58it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+qwen done 54.07 s, worst paragraph match 0.943
+--- w_voxcpm design rc=0 (784s)
+design 0 9.12
+design 1 8.8
+design 2 8.48
+
+24 [00:10<01:24,  4.43it/s]
+ 12%|█▏        | 49/424 [00:10<01:24,  4.45it/s]
+ 12%|█▏        | 50/424 [00:11<01:23,  4.47it/s]
+ 12%|█▏        | 51/424 [00:11<01:23,  4.46it/s]
+ 12%|█▏        | 52/424 [00:11<01:23,  4.47it/s]
+ 12%|█▎        | 53/424 [00:11<01:22,  4.49it/s]
+ 13%|█▎        | 54/424 [00:12<01:22,  4.50it/s]
+ 13%|█▎        | 54/424 [00:12<01:23,  4.45it/s]
+
+  0%|          | 0/424 [00:00<?, ?it/s]
+  0%|          | 1/424 [00:00<01:56,  3.62it/s]
+  0%|          | 2/424 [00:00<01:43,  4.08it/s]
+  1%|          | 3/424 [00:00<01:39,  4.25it/s]
+  1%|          | 4/424 [00:00<01:42,  4.11it/s]
+  1%|          | 5/424 [00:01<01:38,  4.24it/s]
+  1%|▏         | 6/424 [00:01<01:36,  4.34it/s]
+  2%|▏         | 7/424 [00:01<01:34,  4.40it/s]
+  2%|▏         | 8/424 [00:01<01:34,  4.42it/s]
+  2%|▏         | 9/424 [00:02<01:33,  4.43it/s]
+  2%|▏         | 10/424 [00:02<01:33,  4.45it/s]
+  3%|▎         | 11/424 [00:02<01:32,  4.47it/s]
+  3%|▎         | 12/424 [00:02<01:31,  4.48it/s]
+  3%|▎         | 13/424 [00:02<01:32,  4.46it/s]
+  3%|▎         | 14/424 [00:03<01:31,  4.48it/s]
+  4%|▎         | 15/424 [00:03<01:31,  4.49it/s]
+  4%|▍         | 16/424 [00:03<01:30,  4.50it/s]
+  4%|▍         | 17/424 [00:03<01:30,  4.50it/s]
+  4%|▍         | 18/424 [00:04<01:30,  4.48it/s]
+  4%|▍         | 19/424 [00:04<01:30,  4.50it/s]
+  5%|▍         | 20/424 [00:04<01:29,  4.50it/s]
+  5%|▍         | 21/424 [00:04<01:29,  4.51it/s]
+  5%|▌         | 22/424 [00:04<01:29,  4.50it/s]
+  5%|▌         | 23/424 [00:05<01:29,  4.49it/s]
+  6%|▌         | 24/424 [00:05<01:29,  4.49it/s]
+  6%|▌         | 25/424 [00:05<01:29,  4.47it/s]
+  6%|▌         | 26/424 [00:05<01:28,  4.47it/s]
+  6%|▋         | 27/424 [00:06<01:28,  4.46it/s]
+  7%|▋         | 28/424 [00:06<01:28,  4.48it/s]
+  7%|▋         | 29/424 [00:06<01:27,  4.49it/s]
+  7%|▋         | 30/424 [00:06<01:27,  4.50it/s]
+  7%|▋         | 31/424 [00:06<01:27,  4.49it/s]
+  8%|▊         | 32/424 [00:07<01:27,  4.49it/s]
+  8%|▊         | 33/424 [00:07<01:26,  4.51it/s]
+  8%|▊         | 34/424 [00:07<01:26,  4.52it/s]
+  8%|▊         | 35/424 [00:07<01:26,  4.50it/s]
+  8%|▊         | 36/424 [00:08<01:26,  4.50it/s]
+  9%|▊         | 37/424 [00:08<01:25,  4.51it/s]
+  9%|▉         | 38/424 [00:08<01:25,  4.52it/s]
+  9%|▉         | 39/424 [00:08<01:24,  4.54it/s]
+  9%|▉         | 40/424 [00:08<01:25,  4.51it/s]
+ 10%|▉         | 41/424 [00:09<01:24,  4.53it/s]
+ 10%|▉         | 42/424 [00:09<01:24,  4.54it/s]
+ 10%|█         | 43/424 [00:09<01:23,  4.55it/s]
+ 10%|█         | 44/424 [00:09<01:23,  4.56it/s]
+ 11%|█         | 45/424 [00:10<01:23,  4.57it/s]
+ 11%|█         | 46/424 [00:10<01:23,  4.55it/s]
+ 11%|█         | 47/424 [00:10<01:23,  4.53it/s]
+ 11%|█▏        | 48/424 [00:10<01:23,  4.51it/s]
+ 12%|█▏        | 49/424 [00:10<01:26,  4.32it/s]
+ 12%|█▏        | 50/424 [00:11<01:27,  4.29it/s]
+ 12%|█▏        | 51/424 [00:11<01:25,  4.35it/s]
+ 12%|█▏        | 52/424 [00:11<01:24,  4.40it/s]
+ 12%|█▏        | 52/424 [00:11<01:24,  4.41it/s]
+
+voxcpm designs [{"i": 0, "match": 1.0, "dur": 9.12, "f0": 108.5, "heard": "Every great career has a beginning. Most of them start in small places on quiet nights when nobody in the stands is watching closely."}, {"i": 1, "match": 1.0, "dur": 8.8, "f0": 115.9, "heard": "Every great career has a beginning. Most of them start in small places, on quiet nights, when nobody in the stands is watching closely."}, {"i": 2, "match": 1.0, "dur": 8.48, "f0": 110.7, "heard": "Every great career has a beginning. Most of them start in small places, on quiet nights, when nobody in the stands is watching closely."}]
+--- w_voxcpm gen /tmp/vt/voxcpm_design_2.wav rc=0 (1069s)
+take 0 0 11.84
+take 0 1 11.2
+take 0 2 11.2
+take 1 0 7.68
+take 1 1 7.36
+take 1 2 7.52
+take 2 0 8.48
+take 2 1 9.28
+take 2 2 9.12
+take 3 0 9.44
+take 3 1 8.96
+take 3 2 9.12
+take 4 0 15.36
+take 4 1 15.04
+take 4 2 15.52
+take 5 0 3.2
+take 5 1 2.88
+take 5 2 3.04
+
+00:21<00:57,  4.38it/s]
+ 27%|██▋       | 95/346 [00:21<00:57,  4.39it/s]
+ 28%|██▊       | 96/346 [00:21<00:56,  4.41it/s]
+ 28%|██▊       | 96/346 [00:22<00:57,  4.35it/s]
+
+  0%|          | 0/88 [00:00<?, ?it/s]
+  1%|          | 1/88 [00:00<00:26,  3.25it/s]
+  2%|▏         | 2/88 [00:00<00:22,  3.87it/s]
+  3%|▎         | 3/88 [00:00<00:20,  4.10it/s]
+  5%|▍         | 4/88 [00:00<00:19,  4.25it/s]
+  6%|▌         | 5/88 [00:01<00:19,  4.34it/s]
+  7%|▋         | 6/88 [00:01<00:18,  4.36it/s]
+  8%|▊         | 7/88 [00:01<00:18,  4.37it/s]
+  9%|▉         | 8/88 [00:01<00:18,  4.39it/s]
+ 10%|█         | 9/88 [00:02<00:17,  4.42it/s]
+ 11%|█▏        | 10/88 [00:02<00:17,  4.34it/s]
+ 12%|█▎        | 11/88 [00:02<00:17,  4.28it/s]
+ 14%|█▎        | 12/88 [00:02<00:17,  4.31it/s]
+ 15%|█▍        | 13/88 [00:03<00:17,  4.35it/s]
+ 16%|█▌        | 14/88 [00:03<00:16,  4.37it/s]
+ 17%|█▋        | 15/88 [00:03<00:16,  4.39it/s]
+ 18%|█▊        | 16/88 [00:03<00:16,  4.38it/s]
+ 19%|█▉        | 17/88 [00:03<00:16,  4.42it/s]
+ 20%|██        | 18/88 [00:04<00:15,  4.43it/s]
+ 22%|██▏       | 19/88 [00:04<00:15,  4.42it/s]
+ 22%|██▏       | 19/88 [00:04<00:16,  4.20it/s]
+
+  0%|          | 0/88 [00:00<?, ?it/s]
+  1%|          | 1/88 [00:00<00:26,  3.26it/s]
+  2%|▏         | 2/88 [00:00<00:22,  3.84it/s]
+  3%|▎         | 3/88 [00:00<00:20,  4.06it/s]
+  5%|▍         | 4/88 [00:00<00:20,  4.19it/s]
+  6%|▌         | 5/88 [00:01<00:19,  4.27it/s]
+  7%|▋         | 6/88 [00:01<00:18,  4.33it/s]
+  8%|▊         | 7/88 [00:01<00:18,  4.31it/s]
+  9%|▉         | 8/88 [00:01<00:18,  4.24it/s]
+ 10%|█         | 9/88 [00:02<00:18,  4.30it/s]
+ 11%|█▏        | 10/88 [00:02<00:17,  4.33it/s]
+ 12%|█▎        | 11/88 [00:02<00:17,  4.36it/s]
+ 14%|█▎        | 12/88 [00:02<00:17,  4.37it/s]
+ 15%|█▍        | 13/88 [00:03<00:17,  4.40it/s]
+ 16%|█▌        | 14/88 [00:03<00:16,  4.41it/s]
+ 17%|█▋        | 15/88 [00:03<00:16,  4.41it/s]
+ 18%|█▊        | 16/88 [00:03<00:16,  4.40it/s]
+ 19%|█▉        | 17/88 [00:03<00:16,  4.41it/s]
+ 19%|█▉        | 17/88 [00:04<00:17,  4.16it/s]
+
+  0%|          | 0/88 [00:00<?, ?it/s]
+  1%|          | 1/88 [00:00<00:26,  3.29it/s]
+  2%|▏         | 2/88 [00:00<00:22,  3.87it/s]
+  3%|▎         | 3/88 [00:00<00:20,  4.11it/s]
+  5%|▍         | 4/88 [00:00<00:19,  4.21it/s]
+  6%|▌         | 5/88 [00:01<00:19,  4.26it/s]
+  7%|▋         | 6/88 [00:01<00:18,  4.32it/s]
+  8%|▊         | 7/88 [00:01<00:18,  4.34it/s]
+  9%|▉         | 8/88 [00:01<00:18,  4.36it/s]
+ 10%|█         | 9/88 [00:02<00:18,  4.36it/s]
+ 11%|█▏        | 10/88 [00:02<00:17,  4.38it/s]
+ 12%|█▎        | 11/88 [00:02<00:17,  4.39it/s]
+ 14%|█▎        | 12/88 [00:02<00:17,  4.35it/s]
+ 15%|█▍        | 13/88 [00:03<00:17,  4.38it/s]
+ 16%|█▌        | 14/88 [00:03<00:16,  4.37it/s]
+ 17%|█▋        | 15/88 [00:03<00:16,  4.38it/s]
+ 18%|█▊        | 16/88 [00:03<00:16,  4.37it/s]
+ 19%|█▉        | 17/88 [00:03<00:16,  4.37it/s]
+ 20%|██        | 18/88 [00:04<00:16,  4.36it/s]
+ 20%|██        | 18/88 [00:04<00:16,  4.17it/s]
+
+voxcpm done 56.64 s, worst paragraph match 0.943
+done {"qwen": {"ok": true, "s": 54.07, "min": 0.943}, "voxcpm": {"ok": true, "s": 56.64, "min": 0.943}}
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 334795 bytes to __results__.html

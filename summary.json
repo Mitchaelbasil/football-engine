@@ -1,0 +1,380 @@
+{
+ "device": "Tesla T4",
+ "engines": {
+  "qwen": {
+   "ok": true,
+   "designs": [
+    {
+     "i": 0,
+     "match": 1.0,
+     "dur": 9.04,
+     "f0": 95.8,
+     "heard": "Every great career has a beginning. Most of them start in small places on quiet nights, when nobody in the stands is watching closely."
+    },
+    {
+     "i": 1,
+     "match": 1.0,
+     "dur": 8.32,
+     "f0": 92.8,
+     "heard": "Every great career has a beginning. Most of them start in small places on quiet nights when nobody in the stands is watching closely."
+    },
+    {
+     "i": 2,
+     "match": 1.0,
+     "dur": 11.2,
+     "f0": 91.5,
+     "heard": "Every great career has a beginning. Most of them start in small places, on quiet nights, when nobody in the stands is watching closely."
+    }
+   ],
+   "design_pick": 0,
+   "paragraphs": [
+    {
+     "p": 0,
+     "best_take": 0,
+     "match": 1.0,
+     "heard": "Nobody in the history of football has ever scored 1,000 official goals, not Pele, not Romario. Both of them claimed it, but they counted friendlies and exhibition games.",
+     "all": [
+      {
+       "t": 0,
+       "match": 1.0,
+       "dur": 10.88,
+       "heard": "Nobody in the history of football has ever scored 1,000 official goals, not Pele, not Romario. Both of them claimed it, but they counted friendlies and exhibition games."
+      },
+      {
+       "t": 1,
+       "match": 1.0,
+       "dur": 11.52,
+       "heard": "Nobody in the history of football has ever scored 1,000 official goals, not Pele, not Romario. Both of them claimed it, but they counted friendlies and exhibition games."
+      },
+      {
+       "t": 2,
+       "match": 0.931,
+       "dur": 12.08,
+       "heard": "Nobody in the history of football has ever scored 1,000 official goals, not Palais, not Romario. Both of them claimed it, but they counted friendlies in exhibition games."
+      }
+     ]
+    },
+    {
+     "p": 1,
+     "best_take": 0,
+     "match": 1.0,
+     "heard": "Cristiano Ronaldo wants the real thing. Every goal on his count came in an official match for club or country.",
+     "all": [
+      {
+       "t": 0,
+       "match": 1.0,
+       "dur": 7.76,
+       "heard": "Cristiano Ronaldo wants the real thing. Every goal on his count came in an official match for club or country."
+      },
+      {
+       "t": 1,
+       "match": 1.0,
+       "dur": 7.36,
+       "heard": "Cristiano Ronaldo wants the real thing. Every goal on his count came in an official match for club or country."
+      },
+      {
+       "t": 2,
+       "match": 1.0,
+       "dur": 7.76,
+       "heard": "Cristiano Ronaldo wants the real thing. Every goal on his count came in an official match for club or country."
+      }
+     ]
+    },
+    {
+     "p": 2,
+     "best_take": 0,
+     "match": 0.943,
+     "heard": "And here's what makes it strange. He's doing it in his 40s, at an age when most strikers have retired, been forgotten, or moved into television.",
+     "all": [
+      {
+       "t": 0,
+       "match": 0.943,
+       "dur": 8.64,
+       "heard": "And here's what makes it strange. He's doing it in his 40s, at an age when most strikers have retired, been forgotten, or moved into television."
+      },
+      {
+       "t": 1,
+       "match": 0.943,
+       "dur": 8.56,
+       "heard": "And here's what makes it strange. He's doing it in his 40s, at an age when most strikers have retired, been forgotten, or moved into television."
+      },
+      {
+       "t": 2,
+       "match": 0.943,
+       "dur": 8.88,
+       "heard": "And here's what makes it strange. He's doing it in his 40s, at an age when most strikers have retired, been forgotten, or moved into television."
+      }
+     ]
+    },
+    {
+     "p": 3,
+     "best_take": 1,
+     "match": 1.0,
+     "heard": "So how did a skinny kid from Madeira end up chasing a number nobody has ever reached? To understand that, we have to go back to the very first one.",
+     "all": [
+      {
+       "t": 0,
+       "match": 0.967,
+       "dur": 8.64,
+       "heard": "So how did a skinny kid from Madera end up chasing a number nobody has ever reached? To understand that, we have to go back to the very first one."
+      },
+      {
+       "t": 1,
+       "match": 1.0,
+       "dur": 8.0,
+       "heard": "So how did a skinny kid from Madeira end up chasing a number nobody has ever reached? To understand that, we have to go back to the very first one."
+      },
+      {
+       "t": 2,
+       "match": 1.0,
+       "dur": 8.8,
+       "heard": "So how did a skinny kid from Madeira end up chasing a number nobody has ever reached? To understand that, we have to go back to the very first one."
+      }
+     ]
+    },
+    {
+     "p": 4,
+     "best_take": 2,
+     "match": 0.973,
+     "heard": "Lisbon, October 2002. Ronaldo is 17 years old. Against Morerenz, he picks up the ball near halfway, bursts between two defenders, and buries it. Then, deep in injury time, he heads in a second.",
+     "all": [
+      {
+       "t": 0,
+       "match": 0.96,
+       "dur": 14.24,
+       "heard": "Lisbon, October 2002, Ronaldo is 17 years old against Morey Rents. He picks up the ball near halfway, bursts between two defenders, and buries it. Then, deep in injury time, he heads in a second."
+      },
+      {
+       "t": 1,
+       "match": 0.96,
+       "dur": 14.24,
+       "heard": "Lisbon, October 2002. Ronaldo is 17 years old. Against Morei Renzi, he picks up the ball near halfway, bursts between two defenders and buries it. Then, deep in injury time, he heads in a second."
+      },
+      {
+       "t": 2,
+       "match": 0.973,
+       "dur": 15.04,
+       "heard": "Lisbon, October 2002. Ronaldo is 17 years old. Against Morerenz, he picks up the ball near halfway, bursts between two defenders, and buries it. Then, deep in injury time, he heads in a second."
+      }
+     ]
+    },
+    {
+     "p": 5,
+     "best_take": 0,
+     "match": 1.0,
+     "heard": "Two down. 998 to go.",
+     "all": [
+      {
+       "t": 0,
+       "match": 1.0,
+       "dur": 3.52,
+       "heard": "Two down. 998 to go."
+      },
+      {
+       "t": 1,
+       "match": 1.0,
+       "dur": 3.2,
+       "heard": "Two down, 998 to go."
+      },
+      {
+       "t": 2,
+       "match": 1.0,
+       "dur": 3.44,
+       "heard": "Two down, 998 to go."
+      }
+     ]
+    }
+   ],
+   "seconds": 54.07,
+   "min_match": 0.943
+  },
+  "voxcpm": {
+   "ok": true,
+   "designs": [
+    {
+     "i": 0,
+     "match": 1.0,
+     "dur": 9.12,
+     "f0": 108.5,
+     "heard": "Every great career has a beginning. Most of them start in small places on quiet nights when nobody in the stands is watching closely."
+    },
+    {
+     "i": 1,
+     "match": 1.0,
+     "dur": 8.8,
+     "f0": 115.9,
+     "heard": "Every great career has a beginning. Most of them start in small places, on quiet nights, when nobody in the stands is watching closely."
+    },
+    {
+     "i": 2,
+     "match": 1.0,
+     "dur": 8.48,
+     "f0": 110.7,
+     "heard": "Every great career has a beginning. Most of them start in small places, on quiet nights, when nobody in the stands is watching closely."
+    }
+   ],
+   "design_pick": 2,
+   "paragraphs": [
+    {
+     "p": 0,
+     "best_take": 0,
+     "match": 1.0,
+     "heard": "Nobody in the history of football has ever scored 1,000 official goals. Not Pele, not Romario. Both of them claimed it, but they counted friendlies and exhibition games.",
+     "all": [
+      {
+       "t": 0,
+       "match": 1.0,
+       "dur": 11.84,
+       "heard": "Nobody in the history of football has ever scored 1,000 official goals. Not Pele, not Romario. Both of them claimed it, but they counted friendlies and exhibition games."
+      },
+      {
+       "t": 1,
+       "match": 1.0,
+       "dur": 11.2,
+       "heard": "Nobody in the history of football has ever scored 1,000 official goals. Not Pele, not Romario. Both of them claimed it, but they counted friendlies and exhibition games."
+      },
+      {
+       "t": 2,
+       "match": 1.0,
+       "dur": 11.2,
+       "heard": "Nobody in the history of football has ever scored 1,000 official goals. Not Pele, not Romario. Both of them claimed it, but they counted friendlies and exhibition games."
+      }
+     ]
+    },
+    {
+     "p": 1,
+     "best_take": 0,
+     "match": 1.0,
+     "heard": "Cristiano Ronaldo wants the real thing. Every goal on his count came in an official match for club or country.",
+     "all": [
+      {
+       "t": 0,
+       "match": 1.0,
+       "dur": 7.68,
+       "heard": "Cristiano Ronaldo wants the real thing. Every goal on his count came in an official match for club or country."
+      },
+      {
+       "t": 1,
+       "match": 1.0,
+       "dur": 7.36,
+       "heard": "Cristiano Ronaldo wants the real thing. Every goal on his count came in an official match for club or country."
+      },
+      {
+       "t": 2,
+       "match": 1.0,
+       "dur": 7.52,
+       "heard": "Cristiano Ronaldo wants the real thing. Every goal on his count came in an official match for club or country."
+      }
+     ]
+    },
+    {
+     "p": 2,
+     "best_take": 0,
+     "match": 0.943,
+     "heard": "And here's what makes it strange. He's doing it in his 40s, at an age when most strikers have retired, been forgotten or moved into television.",
+     "all": [
+      {
+       "t": 0,
+       "match": 0.943,
+       "dur": 8.48,
+       "heard": "And here's what makes it strange. He's doing it in his 40s, at an age when most strikers have retired, been forgotten or moved into television."
+      },
+      {
+       "t": 1,
+       "match": 0.943,
+       "dur": 9.28,
+       "heard": "And here's what makes it strange. He's doing it in his 40s at an age when most strikers have retired, been forgotten or moved into television."
+      },
+      {
+       "t": 2,
+       "match": 0.943,
+       "dur": 9.12,
+       "heard": "And here's what makes it strange. He's doing it in his 40s, at an age when most strikers have retired, been forgotten, or moved into television."
+      }
+     ]
+    },
+    {
+     "p": 3,
+     "best_take": 0,
+     "match": 1.0,
+     "heard": "So how did a skinny kid from Madeira end up chasing a number nobody has ever reached? To understand that, we have to go back to the very first one.",
+     "all": [
+      {
+       "t": 0,
+       "match": 1.0,
+       "dur": 9.44,
+       "heard": "So how did a skinny kid from Madeira end up chasing a number nobody has ever reached? To understand that, we have to go back to the very first one."
+      },
+      {
+       "t": 1,
+       "match": 1.0,
+       "dur": 8.96,
+       "heard": "So how did a skinny kid from Madeira end up chasing a number nobody has ever reached? To understand that, we have to go back to the very first one."
+      },
+      {
+       "t": 2,
+       "match": 1.0,
+       "dur": 9.12,
+       "heard": "So how did a skinny kid from Madeira end up chasing a number nobody has ever reached? To understand that, we have to go back to the very first one."
+      }
+     ]
+    },
+    {
+     "p": 4,
+     "best_take": 0,
+     "match": 0.973,
+     "heard": "Lisbon. October 2002. Ronaldo is 17 years old. Against Morerence, he picks up the ball near halfway, bursts between two defenders and buries it. Then, deep in injury time, he heads in a second.",
+     "all": [
+      {
+       "t": 0,
+       "match": 0.973,
+       "dur": 15.36,
+       "heard": "Lisbon. October 2002. Ronaldo is 17 years old. Against Morerence, he picks up the ball near halfway, bursts between two defenders and buries it. Then, deep in injury time, he heads in a second."
+      },
+      {
+       "t": 1,
+       "match": 0.973,
+       "dur": 15.04,
+       "heard": "Lisbon, October 2002, Ronaldo is 17 years old. Against Morangrance, he picks up the ball near halfway, bursts between two defenders and buries it. Then, deep in injury time, he heads in a second."
+      },
+      {
+       "t": 2,
+       "match": 0.973,
+       "dur": 15.52,
+       "heard": "Lisbon. October 2002. Ronaldo is 17 years old. Against Morerence, he picks up the ball near halfway, bursts between two defenders, and buries it. Then, deep in injury time, he heads in a second."
+      }
+     ]
+    },
+    {
+     "p": 5,
+     "best_take": 0,
+     "match": 1.0,
+     "heard": "Two down, 998 to go.",
+     "all": [
+      {
+       "t": 0,
+       "match": 1.0,
+       "dur": 3.2,
+       "heard": "Two down, 998 to go."
+      },
+      {
+       "t": 1,
+       "match": 1.0,
+       "dur": 2.88,
+       "heard": "Two down, 998 to go."
+      },
+      {
+       "t": 2,
+       "match": 1.0,
+       "dur": 3.04,
+       "heard": "Two down, 998 to go."
+      }
+     ]
+    }
+   ],
+   "seconds": 56.64,
+   "min_match": 0.943
+  }
+ },
+ "seconds_total": 1079
+}
