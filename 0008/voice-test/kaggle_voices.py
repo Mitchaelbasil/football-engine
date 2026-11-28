@@ -30,14 +30,25 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", type=Path, default=Path("/tmp/raw"))
     ap.add_argument("--timeout-min", type=int, default=170)
+    ap.add_argument("--long", action="store_true", help="VoxCPM2 long-form test with the locked narrator reference")
     a = ap.parse_args()
-    cfg = json.loads((HERE / "script.json").read_text())
     user = os.environ.get("KAGGLE_USER", "mitchaelbasil")
-    kid = f"{user}/{SLUG}"
     work = Path(tempfile.mkdtemp(prefix="kv_"))
-    (work / "run.py").write_text((HERE / "kernel_voices.py").read_text().replace("__CFG__", json.dumps(cfg)))
+    if a.long:
+        import base64
+        kid = f"{user}/{SLUG}-long"
+        cfg = json.loads((HERE / "long_script.json").read_text())
+        ref = base64.b64encode((HERE.parent / "voice" / "narrator_ref.flac").read_bytes()).decode()
+        code = (HERE / "kernel_long.py").read_text().replace("__CFG__", json.dumps(cfg)).replace("__REF_B64__", ref)
+        want = ("voxcpm_long.wav",)
+    else:
+        kid = f"{user}/{SLUG}"
+        cfg = json.loads((HERE / "script.json").read_text())
+        code = (HERE / "kernel_voices.py").read_text().replace("__CFG__", json.dumps(cfg))
+        want = ("qwen.wav", "voxcpm.wav")
+    (work / "run.py").write_text(code)
     (work / "kernel-metadata.json").write_text(json.dumps({
-        "id": kid, "title": SLUG, "code_file": "run.py", "language": "python", "kernel_type": "script",
+        "id": kid, "title": kid.split("/")[1], "code_file": "run.py", "language": "python", "kernel_type": "script",
         "is_private": True, "enable_gpu": True, "enable_tpu": False, "enable_internet": True,
         "dataset_sources": [], "competition_sources": [], "kernel_sources": [],
     }))
@@ -70,7 +81,7 @@ def main():
             shutil.copy(f, a.out / f.name)
             got.append(f.name)
     print("kaggle: files", sorted(got), flush=True)
-    if not any(n in got for n in ("qwen.wav", "voxcpm.wav")):
+    if not any(n in got for n in want):
         err = next(out.rglob("error.txt"), None)
         detail = (err.read_text()[-3000:] if err else "") + "\n--- log ---\n" + logs[-3000:]
         if not detail.strip():
