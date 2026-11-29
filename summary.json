@@ -1,0 +1,222 @@
+{
+ "device": "Tesla T4",
+ "worker_wall_s": 211,
+ "gen_seconds": 100.0,
+ "ref_f0": {
+  "narrator": 145.7
+ },
+ "speaker_gain": {
+  "narrator": 1.0
+ },
+ "seconds": 48.6,
+ "paragraphs": [
+  {
+   "p": 0,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 3.2,
+   "gen_s": 24.9,
+   "heard": "He chipped the last penalty of a European final.",
+   "sim": 0.929,
+   "f0": 151.8,
+   "wps": 2.81,
+   "start": 0.0
+  },
+  {
+   "p": 1,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 0.88,
+   "dur": 3.68,
+   "gen_s": 5.9,
+   "heard": "You see Missit, and he fears he'll be sent down a mine.",
+   "sim": 0.897,
+   "f0": 144.8,
+   "wps": 3.53,
+   "start": 3.08
+  },
+  {
+   "p": 2,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 4.32,
+   "gen_s": 6.8,
+   "heard": "and the World Cup winner in goal grins. Got any chocolate?",
+   "sim": 0.966,
+   "f0": 146.9,
+   "wps": 2.55,
+   "start": 6.64
+  },
+  {
+   "p": 3,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 2.08,
+   "gen_s": 3.6,
+   "heard": "It all started with chocolate.",
+   "sim": 0.921,
+   "f0": 144.7,
+   "wps": 2.4,
+   "start": 10.92
+  },
+  {
+   "p": 4,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 4.8,
+   "gen_s": 7.6,
+   "heard": "Every day he bets his own keeper chocolate on penalties and loses.",
+   "sim": 0.966,
+   "f0": 154.8,
+   "wps": 2.5,
+   "start": 12.96
+  },
+  {
+   "p": 5,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 2.72,
+   "gen_s": 4.5,
+   "heard": "Then beer. Then his boots.",
+   "sim": 0.927,
+   "f0": 140.9,
+   "wps": 1.84,
+   "start": 17.66
+  },
+  {
+   "p": 6,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 3.04,
+   "gen_s": 5.0,
+   "heard": "Then he notices his keeper always dives for a corner.",
+   "sim": 0.954,
+   "f0": 150.7,
+   "wps": 3.29,
+   "start": 20.03
+  },
+  {
+   "p": 7,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 4.0,
+   "gen_s": 6.6,
+   "heard": "So he waits for the dive and chips it softly down the middle.",
+   "sim": 0.951,
+   "f0": 148.2,
+   "wps": 3.25,
+   "start": 23.28
+  },
+  {
+   "p": 8,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 2.88,
+   "gen_s": 4.8,
+   "heard": "He wins so much chocolate, he gets fat.",
+   "sim": 0.924,
+   "f0": 154.7,
+   "wps": 2.78,
+   "start": 27.0
+  },
+  {
+   "p": 9,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 3.84,
+   "gen_s": 6.3,
+   "heard": "For two years, he tells nobody until the final.",
+   "sim": 0.951,
+   "f0": 176.3,
+   "wps": 2.34,
+   "start": 29.84
+  },
+  {
+   "p": 10,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 5.76,
+   "gen_s": 9.1,
+   "heard": "The World Cup winner flies into the corner and the ball floats over him into the net.",
+   "sim": 0.978,
+   "f0": 160.8,
+   "wps": 2.95,
+   "start": 33.74
+  },
+  {
+   "p": 11,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 2.72,
+   "gen_s": 4.5,
+   "heard": "Then he tosses the keeper a chocolate bar.",
+   "sim": 0.946,
+   "f0": 170.2,
+   "wps": 2.94,
+   "start": 39.27
+  },
+  {
+   "p": 12,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 6.72,
+   "gen_s": 10.5,
+   "heard": "And the keeper, he didn't speak to him for 35 years, but he did pin Panenka's face to a dartboard.",
+   "sim": 0.951,
+   "f0": 161.4,
+   "wps": 2.98,
+   "start": 41.94
+  }
+ ],
+ "by_speaker": {
+  "narrator": {
+   "n": 13,
+   "sim_min": 0.897,
+   "sim_median": 0.951,
+   "f0_median": 151.8
+  }
+ },
+ "stats": {
+  "sim_min": 0.897,
+  "sim_median": 0.951,
+  "f0_median": 151.8,
+  "f0_range": [
+   140.9,
+   176.3
+  ],
+  "wps_median": 2.81,
+  "wps_range": [
+   1.84,
+   3.53
+  ],
+  "match_min": 0.88,
+  "retakes": 0,
+  "rtf": 2.06
+ },
+ "seconds_total": 267
+}
