@@ -1,0 +1,166 @@
+{
+ "device": "Tesla T4",
+ "worker_wall_s": 198,
+ "gen_seconds": 83.4,
+ "ref_f0": {
+  "narrator": 145.7
+ },
+ "speaker_gain": {
+  "narrator": 1.0
+ },
+ "seconds": 38.1,
+ "paragraphs": [
+  {
+   "p": 0,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 2.56,
+   "gen_s": 27.0,
+   "heard": "Ronaldo strapped weights to his ankles.",
+   "sim": 0.949,
+   "f0": 140.9,
+   "wps": 2.34,
+   "start": 0.0
+  },
+  {
+   "p": 1,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 4.8,
+   "gen_s": 7.4,
+   "heard": "You see, he's 18, and he wants to be the best player in the world.",
+   "sim": 0.95,
+   "f0": 157.8,
+   "wps": 3.12,
+   "start": 2.54
+  },
+  {
+   "p": 2,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 3.84,
+   "gen_s": 6.0,
+   "heard": "His teammates race him to the goal. He runs like a fridge.",
+   "sim": 0.978,
+   "f0": 162.3,
+   "wps": 3.12,
+   "start": 7.22
+  },
+  {
+   "p": 3,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 2.88,
+   "gen_s": 4.5,
+   "heard": "He finishes last, face down in the mud.",
+   "sim": 0.922,
+   "f0": 140.1,
+   "wps": 2.78,
+   "start": 11.08
+  },
+  {
+   "p": 4,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 4.48,
+   "gen_s": 6.9,
+   "heard": "A teammate sneers. Best in the world. You'll be sold by Christmas.",
+   "sim": 0.98,
+   "f0": 158.7,
+   "wps": 2.68,
+   "start": 13.85
+  },
+  {
+   "p": 5,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 5.44,
+   "gen_s": 8.3,
+   "heard": "Then something weird happens. Without the weights, his legs feel like feathers.",
+   "sim": 0.952,
+   "f0": 154.6,
+   "wps": 2.21,
+   "start": 18.2
+  },
+  {
+   "p": 6,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 4.64,
+   "gen_s": 7.2,
+   "heard": "Years later, weights off, he plays a Champions League semi-final at Arsenal.",
+   "sim": 0.934,
+   "f0": 156.8,
+   "wps": 2.59,
+   "start": 23.06
+  },
+  {
+   "p": 7,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 5.12,
+   "gen_s": 7.8,
+   "heard": "The ball drops to him deep in his own half. He backheels it and he runs.",
+   "sim": 0.941,
+   "f0": 153.1,
+   "wps": 3.12,
+   "start": 27.84
+  },
+  {
+   "p": 8,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 5.44,
+   "gen_s": 8.3,
+   "heard": "Arsenal chase him, but this time he wins the race and sweeps it into the net.",
+   "sim": 0.968,
+   "f0": 144.2,
+   "wps": 2.94,
+   "start": 32.9
+  }
+ ],
+ "by_speaker": {
+  "narrator": {
+   "n": 9,
+   "sim_min": 0.922,
+   "sim_median": 0.95,
+   "f0_median": 154.6
+  }
+ },
+ "stats": {
+  "sim_min": 0.922,
+  "sim_median": 0.95,
+  "f0_median": 154.6,
+  "f0_range": [
+   140.1,
+   162.3
+  ],
+  "wps_median": 2.78,
+  "wps_range": [
+   2.21,
+   3.12
+  ],
+  "match_min": 1.0,
+  "retakes": 0,
+  "rtf": 2.19
+ },
+ "seconds_total": 257
+}
