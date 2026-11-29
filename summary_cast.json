@@ -1,0 +1,55 @@
+{
+ "device": "Tesla T4",
+ "worker_wall_s": 495,
+ "voices": [
+  {
+   "id": "1",
+   "desc": "Gravelly football pundit in his sixties, Northern English accent, warm and a bit cheeky, like a man telling stories in a pub.",
+   "ref_match": 1.0,
+   "ref_heard": "Every great career has a beginning. Most of them start in small places, on quiet nights, when nobody in the stands is watching closely.",
+   "sample_match_min": 1.0,
+   "seconds": 29.3
+  },
+  {
+   "id": "2",
+   "desc": "Young energetic male storyteller in his late twenties, American accent, fast and playful, grins through the words and builds hype on every reveal.",
+   "ref_match": 1.0,
+   "ref_heard": "Every great career has a beginning. Most of them start in small places, on quiet nights, when nobody in the stands is watching closely.",
+   "sample_match_min": 1.0,
+   "seconds": 22.8
+  },
+  {
+   "id": "3",
+   "desc": "Female narrator in her thirties, low husky voice, intense and intimate, true-crime style, slow build-ups and hushed reveals.",
+   "ref_match": 1.0,
+   "ref_heard": "Every great career has a beginning. Most of them start in small places on quiet nights when nobody in the stands is watching closely.",
+   "sample_match_min": 1.0,
+   "seconds": 36.6
+  },
+  {
+   "id": "4",
+   "desc": "Irish storyteller in his fifties, warm and theatrical, musical rhythm, like telling an old legend by the fire.",
+   "ref_match": 1.0,
+   "ref_heard": "Every great career has a beginning. Most of them start in small places, on quiet nights, when nobody in the stands is watching closely.",
+   "sample_match_min": 1.0,
+   "seconds": 29.4
+  },
+  {
+   "id": "5",
+   "desc": "Deep Southern American male voice in his fifties, slow drawl, rich bass, big dramatic pauses.",
+   "ref_match": 1.0,
+   "ref_heard": "Every great career has a beginning. Most of them start in small places on quiet nights when nobody in the stands is watching closely.",
+   "sample_match_min": 1.0,
+   "seconds": 35.0
+  },
+  {
+   "id": "6",
+   "desc": "Male football fan in his thirties with a light Brazilian Portuguese accent speaking English, passionate and expressive, smiles when he talks about the game.",
+   "ref_match": 1.0,
+   "ref_heard": "Every great career has a beginning. Most of them start in small places, on quiet nights, when nobody in the stands is watching closely.",
+   "sample_match_min": 1.0,
+   "seconds": 28.1
+  }
+ ],
+ "seconds_total": 531
+}

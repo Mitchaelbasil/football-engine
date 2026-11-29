@@ -1,0 +1,37 @@
+{
+  "note": "0008 narrator casting, 29 Nov 2026. Mitchael: the VoxCPM2 doc voice is good but sounds like one he has heard a lot. Six deliberately different voices, same sample, same engine/settings as production.",
+  "ref_text": "Every great career has a beginning. Most of them start in small places, on quiet nights, when nobody in the stands is watching closely.",
+  "sample": [
+    "The man closest to a thousand official goals almost never scored one.",
+    "Today, at forty-one, he is still chasing goal number one thousand. Nobody in the history of the game has reached it in official matches.",
+    "At fifteen, Cristiano Ronaldo's heart was beating too fast. Not after training. Not after a sprint. Sitting still.",
+    "It could have ended everything. And to understand how close it came, we have to start on an island in the middle of the Atlantic."
+  ],
+  "gap_s": 0.55,
+  "voices": [
+    {
+      "id": "1",
+      "desc": "Gravelly football pundit in his sixties, Northern English accent, warm and a bit cheeky, like a man telling stories in a pub."
+    },
+    {
+      "id": "2",
+      "desc": "Young energetic male storyteller in his late twenties, American accent, fast and playful, grins through the words and builds hype on every reveal."
+    },
+    {
+      "id": "3",
+      "desc": "Female narrator in her thirties, low husky voice, intense and intimate, true-crime style, slow build-ups and hushed reveals."
+    },
+    {
+      "id": "4",
+      "desc": "Irish storyteller in his fifties, warm and theatrical, musical rhythm, like telling an old legend by the fire."
+    },
+    {
+      "id": "5",
+      "desc": "Deep Southern American male voice in his fifties, slow drawl, rich bass, big dramatic pauses."
+    },
+    {
+      "id": "6",
+      "desc": "Male football fan in his thirties with a light Brazilian Portuguese accent speaking English, passionate and expressive, smiles when he talks about the game."
+    }
+  ]
+}
