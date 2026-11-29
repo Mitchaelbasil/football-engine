@@ -1,0 +1,75 @@
+name: 0008 voice cast
+
+# Narrator casting: one ~25 s sample per voice description in 0008/voice-test/cast.json, read by VoxCPM2 exactly as
+# production would (design a reference, then clone it), on Kaggle's free GPU.
+# Output: branch review/0008-voice-cast (cast_N.mp3/.wav at -16 LUFS, cast_ref_N.*, summary_cast.json).
+# Trigger: Actions tab -> Run workflow, or commit 0008/voice-test/cast_request.json (bump "rev").
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 0008/voice-test/cast_request.json
+
+concurrency:
+  group: 0008-voice-cast
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  long:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install deps
+        run: |
+          sudo apt-get update -qq -o Acquire::Retries=3 && sudo apt-get install -y -qq -o Acquire::Retries=3 ffmpeg jq > /dev/null
+          pip install -q kaggle six
+      - name: VoxCPM2 casting on Kaggle GPU
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: |
+          set -o pipefail
+          source 0004/pipeline/kaggle_auth.sh
+          python 0008/voice-test/kaggle_voices.py --cast --timeout-min 220 --out /tmp/raw 2>&1 | tee gen.log
+          grep -E '^kaggle' gen.log | tail -12 | while read -r l; do echo "::notice title=kaggle::${l:0:300}"; done || true
+      - name: Summary
+        if: always()
+        run: |
+          S=/tmp/raw/summary_cast.json
+          [ -f "$S" ] || exit 0
+          jq -r '.voices[] | "voice \(.id): ref_match=\(.ref_match) sample_min=\(.sample_match_min) seconds=\(.seconds)"' "$S" | sed 's/^/::notice title=cast::/'
+          jq -r '"worker_wall=\(.worker_wall_s) total=\(.seconds_total)"' "$S" | sed 's/^/::notice title=cast time::/'
+      - name: Level to -16 LUFS + MP3
+        if: always()
+        run: |
+          mkdir -p /tmp/rv
+          for f in /tmp/raw/cast_*.wav; do
+            [ -f "$f" ] || continue
+            n=$(basename "$f" .wav)
+            J=$(ffmpeg -hide_banner -nostats -i "$f" -af loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json -f null - 2>&1 | sed -n '/^{/,/^}/p')
+            F="measured_I=$(echo "$J" | jq -r .input_i):measured_TP=$(echo "$J" | jq -r .input_tp):measured_LRA=$(echo "$J" | jq -r .input_lra):measured_thresh=$(echo "$J" | jq -r .input_thresh):offset=$(echo "$J" | jq -r .target_offset)"
+            ffmpeg -v error -y -i "$f" -af "loudnorm=I=-16:TP=-1.5:LRA=11:$F:linear=true" -ar 48000 -ac 1 -c:a pcm_s16le "/tmp/rv/$n.wav"
+            ffmpeg -v error -y -i "/tmp/rv/$n.wav" -c:a libmp3lame -b:a 192k "/tmp/rv/$n.mp3"
+          done
+          cp /tmp/raw/summary_cast.json 0008/voice-test/cast.json /tmp/rv/ 2>/dev/null || true
+          [ -f /tmp/raw/kaggle.log ] && tail -c 60000 /tmp/raw/kaggle.log > /tmp/rv/kaggle_tail.log || true
+      - name: Push review/0008-voice-cast
+        if: always()
+        run: |
+          cd /tmp/rv
+          [ -n "$(ls -A)" ] || exit 0
+          git init -q && git checkout -q -b review/0008-voice-cast && git add .
+          git -c user.name=voice-bot -c user.email=bot@users.noreply.github.com commit -qm "0008 voice cast ${{ github.run_id }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:review/0008-voice-cast
+          echo "::notice title=review::pushed $(ls | tr '\n' ' ')"
+      - name: Report failure
+        if: failure()
+        run: |
+          tail -c 3500 gen.log 2>/dev/null | sed ':a;N;$!ba;s/%/%25/g;s/\r/%0D/g;s/\n/%0A/g' | sed 's/^/::error title=long log tail::/'

@@ -31,10 +31,16 @@ def main():
     ap.add_argument("--out", type=Path, default=Path("/tmp/raw"))
     ap.add_argument("--timeout-min", type=int, default=170)
     ap.add_argument("--long", action="store_true", help="VoxCPM2 long-form test with the locked narrator reference")
+    ap.add_argument("--cast", action="store_true", help="VoxCPM2 casting: one sample per voice description in cast.json")
     a = ap.parse_args()
     user = os.environ.get("KAGGLE_USER", "mitchaelbasil")
     work = Path(tempfile.mkdtemp(prefix="kv_"))
-    if a.long:
+    if a.cast:
+        kid = f"{user}/{SLUG}-cast"
+        cfg = json.loads((HERE / "cast.json").read_text())
+        code = (HERE / "kernel_cast.py").read_text().replace("__CFG__", json.dumps(cfg))
+        want = tuple(f"cast_{v['id']}.wav" for v in cfg["voices"])
+    elif a.long:
         # the kernel downloads the reference itself (a big embedded file makes Kaggle reject the push)
         kid = f"{user}/{SLUG}-long"
         cfg = json.loads((HERE / "long_script.json").read_text())

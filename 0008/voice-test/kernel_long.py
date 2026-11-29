@@ -94,7 +94,7 @@ for p, text in enumerate(cfg["paragraphs"]):
         if sc >= cfg["retake_below"]:
             break
     report.append({"p": p, "takes": t + 1, **best})
-json.dump({"gen_seconds": round(gen_s, 1), "paragraphs": report}, open(TMP + "/worker.json", "w"))
+    json.dump({"gen_seconds": round(gen_s, 1), "paragraphs": report}, open(TMP + "/worker.json", "w"))
 '''
 
 summary = {}
@@ -111,8 +111,12 @@ try:
     log("device", summary["device"])
     open(f"{TMP}/w_long.py", "w").write(WORKER)
     w0 = time.time()
-    r = subprocess.run([sys.executable, f"{TMP}/w_long.py"], capture_output=True, text=True, timeout=9000)
-    log(f"--- worker rc={r.returncode} ({time.time() - w0:.0f}s)\n{r.stdout[-3000:]}\n{r.stderr[-3000:]}")
+    try:
+        r = subprocess.run([sys.executable, f"{TMP}/w_long.py"], capture_output=True, text=True, timeout=7200)
+        log(f"--- worker rc={r.returncode} ({time.time() - w0:.0f}s)\n{r.stdout[-6000:]}\n{r.stderr[-3000:]}")
+    except subprocess.TimeoutExpired as e:
+        summary["worker_timeout"] = True
+        log(f"--- worker TIMEOUT ({time.time() - w0:.0f}s)\n{str(e.stdout or '')[-6000:]}\n{str(e.stderr or '')[-3000:]}")
     summary["worker_wall_s"] = round(time.time() - w0)
     wk = json.load(open(f"{TMP}/worker.json"))
     summary["gen_seconds"] = wk["gen_seconds"]
@@ -136,9 +140,10 @@ try:
         return resample_poly(a, 16000, sr).astype(np.float32)
 
     def f0med(a16):
-        f0, vf, _ = librosa.pyin(a16, fmin=60, fmax=320, sr=16000)
-        v = f0[vf]
-        return float(np.nanmedian(v)) if len(v) else 0.0
+        f0 = librosa.yin(a16, fmin=60, fmax=320, sr=16000, frame_length=1024, hop_length=256)
+        rms = librosa.feature.rms(y=a16, frame_length=1024, hop_length=256)[0][: len(f0)]
+        v = f0[: len(rms)][rms > 0.3 * np.median(rms[rms > 0]) * 1.5] if (rms > 0).any() else f0
+        return float(np.median(v)) if len(v) else 0.0
 
     ref16 = load16(f"{TMP}/ref.flac")
     e_ref = emb(ref16)
