@@ -1,5 +1,5 @@
 # Kaggle GPU job (generated per run by kaggle_voices.py --long): 0008 long-form voice test with VoxCPM2.
-# __CFG__ = long_script.json, __REF_URL__ = raw GitHub URL of the locked narrator reference (0008/voice/narrator_ref.flac).
+# __CFG__ = long_script.json, __REFS__ = raw GitHub URLs of the locked references (0008/voice/*_ref.flac).
 # Production rule: one take per paragraph; Whisper checks it; retake (up to max_takes) only if the match < retake_below.
 # Then drift checks per paragraph against the reference: speaker similarity (WavLM x-vector), median pitch, words/s.
 import urllib.request
@@ -11,7 +11,7 @@ import time
 import traceback
 
 CFG = __CFG__
-REF_URL = "__REF_URL__"
+REFS = __REFS__  # {"narrator": raw URL, "hype": raw URL}
 REF_TEXT = "Every great career has a beginning. Most of them start in small places, on quiet nights, when nobody in the stands is watching closely."
 OUT = "/kaggle/working/out"
 TMP = "/tmp/vt"
@@ -19,7 +19,9 @@ os.makedirs(OUT, exist_ok=True)
 os.makedirs(TMP, exist_ok=True)
 CFG["ref_text"] = REF_TEXT
 json.dump(CFG, open(f"{TMP}/cfg.json", "w"))
-urllib.request.urlretrieve(REF_URL, f"{TMP}/ref.flac")
+for _k, _u in REFS.items():
+    urllib.request.urlretrieve(_u, f"{TMP}/ref_{_k}.flac")
+CFG["refs"] = list(REFS)
 t0 = time.time()
 
 
@@ -43,6 +45,8 @@ def words(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
     s = re.sub(r"(\d),(\d)", r"\1\2", s)
     s = re.sub(r"(\d+)\.(\d+)", lambda m: m.group(1) + " point " + " ".join(m.group(2)), s)
+    s = re.sub(r"(\d+)(st|nd|rd|th)\b", lambda m: " " + num2words(int(m.group(1)), to="ordinal") + " ", s)
+    s = re.sub(r"(\d+)s\b", lambda m: " " + num2words(int(m.group(1))) + "s ", s)
     s = re.sub(r"\d+", _num, s)
     return re.findall(r"[a-z']+", s.replace("-", " "))
 def match(ref, hyp):
@@ -70,10 +74,14 @@ from voxcpm import VoxCPM
 m = VoxCPM(voxcpm_model_path=local, zipenhancer_model_path=None, enable_denoiser=False, optimize=False, device="cuda")
 sr = m.tts_model.sample_rate
 asr = pipeline("automatic-speech-recognition", model="openai/whisper-small.en", device=0, torch_dtype=torch.float16)
-ref = TMP + "/ref.wav"
-a, rsr = sf.read(TMP + "/ref.flac", dtype="float32"); sf.write(ref, a, rsr)
+refs = {}
+for k in cfg["refs"]:
+    a, rsr = sf.read(f"{TMP}/ref_{k}.flac", dtype="float32"); refs[k] = f"{TMP}/ref_{k}.wav"; sf.write(refs[k], a, rsr)
+hype = set(cfg.get("hype_lines", []))
 gen_s, report = 0.0, []
 for p, text in enumerate(cfg["paragraphs"]):
+    spk = "hype" if (p in hype and "hype" in refs) else "narrator"
+    ref = refs[spk]
     best = None
     for t in range(cfg["max_takes"]):
         torch.manual_seed(2000 + p * 10 + t); np.random.seed(2000 + p * 10 + t)
@@ -93,7 +101,7 @@ for p, text in enumerate(cfg["paragraphs"]):
         print("take", p, t, sc, round(dur, 2), round(dt, 1), flush=True)
         if sc >= cfg["retake_below"]:
             break
-    report.append({"p": p, "takes": t + 1, **best})
+    report.append({"p": p, "speaker": spk, "takes": t + 1, **best})
     json.dump({"gen_seconds": round(gen_s, 1), "paragraphs": report}, open(TMP + "/worker.json", "w"))
 '''
 
@@ -145,12 +153,14 @@ try:
         v = f0[: len(rms)][rms > 0.3 * np.median(rms[rms > 0]) * 1.5] if (rms > 0).any() else f0
         return float(np.median(v)) if len(v) else 0.0
 
-    ref16 = load16(f"{TMP}/ref.flac")
-    e_ref = emb(ref16)
-    summary["ref_f0"] = round(f0med(ref16), 1)
+    e_ref, summary["ref_f0"] = {}, {}
+    for k in CFG["refs"]:
+        r16 = load16(f"{TMP}/ref_{k}.flac")
+        e_ref[k] = emb(r16)
+        summary["ref_f0"][k] = round(f0med(r16), 1)
     for p in paras:
         a16 = load16(p["path"])
-        p["sim"] = round(float(torch.dot(emb(a16), e_ref)), 3)
+        p["sim"] = round(float(torch.dot(emb(a16), e_ref[p["speaker"]])), 3)
         p["f0"] = round(f0med(a16), 1)
         p["wps"] = round(len(CFG["paragraphs"][p["p"]].split()) / max(p["dur"], 0.1), 2)
 
@@ -160,12 +170,26 @@ try:
         nz = np.flatnonzero(np.abs(a) > thr)
         return a if not len(nz) else a[max(0, nz[0] - int(0.03 * sr)): min(len(a), nz[-1] + int(0.12 * sr))]
 
+    def act_rms(a):
+        fr = 1024
+        e = np.array([np.sqrt(np.mean(a[i:i + fr] ** 2)) for i in range(0, len(a) - fr, fr)])
+        e = e[e > 0.1 * e.max()] if len(e) else e
+        return float(np.median(e)) if len(e) else 1.0
+
+    lv = {}
+    for p in paras:
+        a, _ = sf.read(p["path"], dtype="float32")
+        lv.setdefault(p["speaker"], []).append(act_rms(a))
+    base = float(np.median(lv["narrator"]))
+    gain = {k: base / float(np.median(v)) for k, v in lv.items()}
+    summary["speaker_gain"] = {k: round(g, 3) for k, g in gain.items()}
+
     sr_out = 48000
     gap = np.zeros(int(CFG["gap_s"] * sr_out), dtype=np.float32)
     parts, t = [], 0.0
     for i, p in enumerate(paras):
         a, sr = sf.read(p["path"], dtype="float32")
-        a = trim(a, sr)
+        a = trim(a, sr) * gain[p["speaker"]]
         if sr != sr_out:
             a = resample_poly(a, sr_out, sr).astype(np.float32)
         if i:
@@ -179,6 +203,12 @@ try:
     for p in paras:
         p.pop("path", None)
     summary["paragraphs"] = paras
+    for k in CFG["refs"]:
+        q = [p for p in paras if p["speaker"] == k]
+        if q:
+            summary.setdefault("by_speaker", {})[k] = {"n": len(q), "sim_min": min(x["sim"] for x in q),
+                                                     "sim_median": float(np.median([x["sim"] for x in q])),
+                                                     "f0_median": float(np.median([x["f0"] for x in q if x["f0"]] or [0]))}
     sims = [p["sim"] for p in paras]
     f0s = [p["f0"] for p in paras if p["f0"]]
     wps = [p["wps"] for p in paras]

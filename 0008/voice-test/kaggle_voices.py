@@ -45,8 +45,11 @@ def main():
         kid = f"{user}/{SLUG}-long"
         cfg = json.loads((HERE / "long_script.json").read_text())
         repo, sha = os.environ.get("GITHUB_REPOSITORY", "Mitchaelbasil/football-engine"), os.environ.get("GITHUB_SHA", "main")
-        ref = f"https://raw.githubusercontent.com/{repo}/{sha}/0008/voice/narrator_ref.flac"
-        code = (HERE / "kernel_long.py").read_text().replace("__CFG__", json.dumps(cfg)).replace("__REF_URL__", ref)
+        raw = f"https://raw.githubusercontent.com/{repo}/{sha}/0008/voice"
+        refs = {"narrator": f"{raw}/narrator_ref.flac"}
+        if cfg.get("hype_lines"):
+            refs["hype"] = f"{raw}/hype_ref.flac"
+        code = (HERE / "kernel_long.py").read_text().replace("__CFG__", json.dumps(cfg)).replace("__REFS__", json.dumps(refs))
         want = ("voxcpm_long.wav",)
     else:
         kid = f"{user}/{SLUG}"

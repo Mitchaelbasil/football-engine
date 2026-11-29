@@ -1,5 +1,5 @@
 {
-  "note": "0008 long voice test, 28 Nov 2026: ~6 min episode-length draft (Road to 1,000 EP.01 'The First One'). A voice test, not the approved pilot script. Numbers as words.",
+  "note": "0008 duo voice test, 29 Nov 2026: narrator = cast 6 (Brazilian-accented fan), hype = cast 2 (young American) on hooks, rehooks and punchlines only (section-level handoffs, never back-and-forth). Road to 1,000 EP.01 draft.",
   "paragraphs": [
     "The man closest to a thousand official goals almost never scored one.",
     "Today, at forty-one, he is still chasing goal number one thousand. Nobody in the history of the game has reached it in official matches.",
@@ -78,5 +78,19 @@
   ],
   "gap_s": 0.55,
   "max_takes": 3,
-  "retake_below": 0.85
+  "retake_below": 0.85,
+  "hype_lines": [
+    0,
+    10,
+    15,
+    16,
+    21,
+    23,
+    28,
+    32,
+    34,
+    35,
+    45,
+    48
+  ]
 }
