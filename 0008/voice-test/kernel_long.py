@@ -180,7 +180,7 @@ try:
     for p in paras:
         a, _ = sf.read(p["path"], dtype="float32")
         lv.setdefault(p["speaker"], []).append(act_rms(a))
-    base = float(np.median(lv["narrator"]))
+    base = float(np.median(lv.get("narrator") or next(iter(lv.values()))))
     gain = {k: base / float(np.median(v)) for k, v in lv.items()}
     summary["speaker_gain"] = {k: round(g, 3) for k, g in gain.items()}
 

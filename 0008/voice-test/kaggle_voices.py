@@ -31,6 +31,8 @@ def main():
     ap.add_argument("--out", type=Path, default=Path("/tmp/raw"))
     ap.add_argument("--timeout-min", type=int, default=170)
     ap.add_argument("--long", action="store_true", help="VoxCPM2 long-form test with the locked narrator reference")
+    ap.add_argument("--script", type=Path, default=None, help="--long: script JSON (default long_script.json)")
+    ap.add_argument("--slug", default="long", help="--long: Kaggle kernel suffix (one per pipeline, so runs never collide)")
     ap.add_argument("--cast", action="store_true", help="VoxCPM2 casting: one sample per voice description in cast.json")
     a = ap.parse_args()
     user = os.environ.get("KAGGLE_USER", "mitchaelbasil")
@@ -42,8 +44,8 @@ def main():
         want = tuple(f"cast_{v['id']}.wav" for v in cfg["voices"])
     elif a.long:
         # the kernel downloads the reference itself (a big embedded file makes Kaggle reject the push)
-        kid = f"{user}/{SLUG}-long"
-        cfg = json.loads((HERE / "long_script.json").read_text())
+        kid = f"{user}/{SLUG}-{a.slug}"
+        cfg = json.loads((a.script or (HERE / "long_script.json")).read_text())
         repo, sha = os.environ.get("GITHUB_REPOSITORY", "Mitchaelbasil/football-engine"), os.environ.get("GITHUB_SHA", "main")
         raw = f"https://raw.githubusercontent.com/{repo}/{sha}/0008/voice"
         refs = {"narrator": f"{raw}/narrator_ref.flac"}

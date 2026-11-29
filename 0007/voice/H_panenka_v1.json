@@ -1,0 +1,39 @@
+{
+ "note": "0007 H (Panenka), locked script H_panenka_v1 (approved 29 Nov 2026). Every line in the hype voice (cast 2).",
+ "paragraphs": [
+  "He chipped the last penalty of a European final.",
+  "You see, miss it, and he fears he'll be sent down a mine.",
+  "And the World Cup winner in goal grins. \"Got any chocolate?\"",
+  "It all started with chocolate.",
+  "Every day, he bets his own keeper chocolate on penalties. And loses.",
+  "Then beer. Then his boots.",
+  "Then he notices his keeper always dives for a corner.",
+  "So he waits for the dive, and chips it softly down the middle.",
+  "He wins so much chocolate, he gets fat.",
+  "For two years, he tells nobody. Until the final.",
+  "The World Cup winner flies into the corner, and the ball floats over him into the net.",
+  "Then he tosses the keeper a chocolate bar.",
+  "And the keeper? He didn't speak to him for thirty-five years. But he did pin Panenka's face to a dartboard."
+ ],
+ "hype_lines": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "gap_s": 0.3,
+ "max_takes": 3,
+ "retake_below": 0.85,
+ "sources": [
+  "claude/0007-H-plan.md"
+ ]
+}
