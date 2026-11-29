@@ -1,0 +1,138 @@
+pip --no-deps voxcpm==2.0.3 -> 
+pip transformers==4.57.3 accelerate==1.12.0 einops inflect wetext regex pydantic safetensors l -> sets<4,>=3, but you have datasets 4.8.5 which is incompatible.
+gradio-client 2.7.2 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+gradio 6.30.0 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+diffusers 0.42.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.
+
+device Tesla T4
+--- worker rc=0 (594s)
+take 0 0 1.0 3.52 26.1
+take 1 0 1.0 8.48 12.2
+take 2 0 1.0 7.84 11.3
+take 3 0 1.0 8.0 11.5
+take 4 0 1.0 9.12 13.2
+take 5 0 1.0 9.28 13.4
+take 6 0 1.0 8.0 11.6
+take 7 0 0.968 10.08 14.5
+take 8 0 0.905 7.52 10.9
+take 9 0 1.0 5.12 7.6
+take 10 0 1.0 1.76 2.8
+take 11 0 1.0 8.48 12.2
+take 12 0 1.0 4.0 6.1
+take 13 0 1.0 10.08 14.5
+take 14 0 1.0 5.92 8.8
+take 15 0 1.0 4.64 6.8
+take 16 0 1.0 2.08 3.3
+take 17 0 1.0 7.68 11.2
+take 18 0 1.0 5.12 7.5
+take 19 0 1.0 7.52 11.1
+take 20 0 1.0 3.04 4.7
+take 21 0 1.0 3.84 5.7
+take 22 0 0.958 8.8 12.8
+take 23 0 1.0 1.6 2.5
+take 24 0 0.947 6.08 9.0
+take 25 0 1.0 6.56 9.6
+take 26 0 1.0 10.56 15.1
+take 27 0 1.0 6.72 9.9
+take 28 0 1.0 2.24 3.5
+take 29 0 0.941 6.72 10.0
+take 30 0 0.938 6.56 9.6
+take 31 0 1.0 3.36 5.2
+take 32 0 1.0 0.96 1.7
+take 33 0 1.0 5.76 8.4
+take 34 0 1.0 3.84 5.7
+take 35 0 1.0 2.24 3.4
+take 36 0 1.0 6.56 9.6
+take 37 0 0.967 12.0 17.2
+take 38 0 1.0 10.4 14.9
+take 39 0 1.0 6.56 9.5
+take 40 0 1.0 6.08 9.0
+take 41 0 1.0 5.6 8.3
+take 42 0 1.0 7.84 11.6
+take 43 0 0.971 7.2 10.5
+take 44 0 1.0 5.6 8.3
+take 45 0 1.0 7.68 11.2
+take 46 0 1.0 5.12 7.6
+take 47 0 1.0 5.28 7.8
+take 48 0 1.0 3.04 4.6
+
+:20,  4.57it/s]
+ 21%|██        | 25/118 [00:05<00:20,  4.55it/s]
+ 22%|██▏       | 26/118 [00:05<00:20,  4.55it/s]
+ 23%|██▎       | 27/118 [00:06<00:19,  4.57it/s]
+ 24%|██▎       | 28/118 [00:06<00:19,  4.56it/s]
+ 25%|██▍       | 29/118 [00:06<00:19,  4.57it/s]
+ 25%|██▌       | 30/118 [00:06<00:19,  4.58it/s]
+ 26%|██▋       | 31/118 [00:06<00:19,  4.56it/s]
+ 26%|██▋       | 31/118 [00:07<00:19,  4.42it/s]
+
+  0%|          | 0/130 [00:00<?, ?it/s]
+  1%|          | 1/130 [00:00<00:40,  3.18it/s]
+  2%|▏         | 2/130 [00:00<00:33,  3.83it/s]
+  2%|▏         | 3/130 [00:00<00:31,  4.09it/s]
+  3%|▎         | 4/130 [00:00<00:29,  4.21it/s]
+  4%|▍         | 5/130 [00:01<00:29,  4.22it/s]
+  5%|▍         | 6/130 [00:01<00:28,  4.32it/s]
+  5%|▌         | 7/130 [00:01<00:27,  4.40it/s]
+  6%|▌         | 8/130 [00:01<00:27,  4.45it/s]
+  7%|▋         | 9/130 [00:02<00:26,  4.49it/s]
+  8%|▊         | 10/130 [00:02<00:26,  4.51it/s]
+  8%|▊         | 11/130 [00:02<00:26,  4.54it/s]
+  9%|▉         | 12/130 [00:02<00:25,  4.55it/s]
+ 10%|█         | 13/130 [00:02<00:25,  4.55it/s]
+ 11%|█         | 14/130 [00:03<00:25,  4.56it/s]
+ 12%|█▏        | 15/130 [00:03<00:25,  4.56it/s]
+ 12%|█▏        | 16/130 [00:03<00:25,  4.53it/s]
+ 13%|█▎        | 17/130 [00:03<00:24,  4.56it/s]
+ 14%|█▍        | 18/130 [00:04<00:24,  4.57it/s]
+ 15%|█▍        | 19/130 [00:04<00:24,  4.59it/s]
+ 15%|█▌        | 20/130 [00:04<00:23,  4.59it/s]
+ 16%|█▌        | 21/130 [00:04<00:23,  4.59it/s]
+ 17%|█▋        | 22/130 [00:04<00:23,  4.56it/s]
+ 18%|█▊        | 23/130 [00:05<00:23,  4.57it/s]
+ 18%|█▊        | 24/130 [00:05<00:23,  4.59it/s]
+ 19%|█▉        | 25/130 [00:05<00:22,  4.58it/s]
+ 20%|██        | 26/130 [00:05<00:22,  4.60it/s]
+ 21%|██        | 27/130 [00:06<00:22,  4.59it/s]
+ 22%|██▏       | 28/130 [00:06<00:22,  4.60it/s]
+ 22%|██▏       | 29/130 [00:06<00:21,  4.60it/s]
+ 23%|██▎       | 30/130 [00:06<00:21,  4.61it/s]
+ 24%|██▍       | 31/130 [00:06<00:21,  4.62it/s]
+ 25%|██▍       | 32/130 [00:07<00:21,  4.62it/s]
+ 25%|██▍       | 32/130 [00:07<00:22,  4.42it/s]
+
+  0%|          | 0/88 [00:00<?, ?it/s]
+  1%|          | 1/88 [00:00<00:24,  3.48it/s]
+  2%|▏         | 2/88 [00:00<00:21,  4.01it/s]
+  3%|▎         | 3/88 [00:00<00:20,  4.22it/s]
+  5%|▍         | 4/88 [00:00<00:19,  4.32it/s]
+  6%|▌         | 5/88 [00:01<00:18,  4.39it/s]
+  7%|▋         | 6/88 [00:01<00:18,  4.45it/s]
+  8%|▊         | 7/88 [00:01<00:18,  4.48it/s]
+  9%|▉         | 8/88 [00:01<00:17,  4.49it/s]
+ 10%|█         | 9/88 [00:02<00:17,  4.51it/s]
+ 11%|█▏        | 10/88 [00:02<00:17,  4.51it/s]
+ 12%|█▎        | 11/88 [00:02<00:17,  4.50it/s]
+ 14%|█▎        | 12/88 [00:02<00:16,  4.47it/s]
+ 15%|█▍        | 13/88 [00:02<00:16,  4.48it/s]
+ 16%|█▌        | 14/88 [00:03<00:16,  4.51it/s]
+ 17%|█▋        | 15/88 [00:03<00:16,  4.53it/s]
+ 18%|█▊        | 16/88 [00:03<00:15,  4.54it/s]
+ 19%|█▉        | 17/88 [00:03<00:15,  4.56it/s]
+ 20%|██        | 18/88 [00:04<00:15,  4.57it/s]
+ 20%|██        | 18/88 [00:04<00:16,  4.32it/s]
+
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795950144.081005       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+/usr/local/lib/python3.13/dist-packages/torch/nn/functional.py:6409: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
+  key_padding_mask = _canonical_mask(
+/usr/local/lib/python3.13/dist-packages/torch/nn/functional.py:6409: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
+  key_padding_mask = _canonical_mask(
+done {"sim_min": 0.898, "sim_median": 0.964, "f0_median": 156.9, "f0_range": [142.6, 223.0], "wps_median": 2.88, "wps_range": [1.86, 4.33], "match_min": 0.905, "retakes": 0, "rtf": 1.5} 310.1 s
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 348511 bytes to __results__.html
