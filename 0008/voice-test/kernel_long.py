@@ -18,10 +18,10 @@ TMP = "/tmp/vt"
 os.makedirs(OUT, exist_ok=True)
 os.makedirs(TMP, exist_ok=True)
 CFG["ref_text"] = REF_TEXT
-json.dump(CFG, open(f"{TMP}/cfg.json", "w"))
 for _k, _u in REFS.items():
     urllib.request.urlretrieve(_u, f"{TMP}/ref_{_k}.flac")
 CFG["refs"] = list(REFS)
+json.dump(CFG, open(f"{TMP}/cfg.json", "w"))
 t0 = time.time()
 
 
