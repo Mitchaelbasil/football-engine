@@ -1,0 +1,31 @@
+{
+ "note": "0007 J (Ronaldo ankle weights), locked script J_ankle_v1 (approved 29 Nov 2026). Every line in the hype voice (cast 2), same as H.",
+ "paragraphs": [
+  "Ronaldo strapped weights to his ankles.",
+  "You see, he's eighteen, and he wants to be the best player in the world.",
+  "His teammates race him to the goal. He runs like a fridge.",
+  "He finishes last, face down in the mud.",
+  "A teammate sneers: \"Best in the world? You'll be sold by Christmas.\"",
+  "Then something weird happens. Without the weights, his legs feel like feathers.",
+  "Years later, weights off, he plays a Champions League semi-final at Arsenal.",
+  "The ball drops to him deep in his own half. He backheels it, and he runs.",
+  "Arsenal chase him, but this time, he wins the race, and sweeps it into the net."
+ ],
+ "hype_lines": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "gap_s": 0.3,
+ "max_takes": 3,
+ "retake_below": 0.85,
+ "sources": [
+  "claude/0007-J-plan.md"
+ ]
+}
