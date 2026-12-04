@@ -1,0 +1,54 @@
+{
+ "device": "Tesla T4",
+ "worker_wall_s": 134,
+ "gen_seconds": 26.7,
+ "ref_f0": {
+  "narrator": 140.7
+ },
+ "speaker_gain": {
+  "narrator": 1.0
+ },
+ "seconds": 2.9,
+ "paragraphs": [
+  {
+   "p": 0,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 3.52,
+   "gen_s": 26.7,
+   "heard": "Best in the world, heh, you'll be sold by Christmas.",
+   "sim": 0.984,
+   "f0": 153.9,
+   "wps": 2.84,
+   "start": 0.0
+  }
+ ],
+ "by_speaker": {
+  "narrator": {
+   "n": 1,
+   "sim_min": 0.984,
+   "sim_median": 0.984,
+   "f0_median": 153.9
+  }
+ },
+ "stats": {
+  "sim_min": 0.984,
+  "sim_median": 0.984,
+  "f0_median": 153.9,
+  "f0_range": [
+   153.9,
+   153.9
+  ],
+  "wps_median": 2.84,
+  "wps_range": [
+   2.84,
+   2.84
+  ],
+  "match_min": 1.0,
+  "retakes": 0,
+  "rtf": 9.21
+ },
+ "seconds_total": 189
+}
