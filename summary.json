@@ -1,0 +1,208 @@
+{
+ "device": "Tesla T4",
+ "worker_wall_s": 187,
+ "gen_seconds": 77.6,
+ "ref_f0": {
+  "narrator": 145.7
+ },
+ "speaker_gain": {
+  "narrator": 1.0
+ },
+ "seconds": 35.0,
+ "paragraphs": [
+  {
+   "p": 0,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 2.56,
+   "gen_s": 24.9,
+   "heard": "This is me, face down in the mud.",
+   "sim": 0.919,
+   "f0": 160.8,
+   "wps": 3.12,
+   "start": 0.0
+  },
+  {
+   "p": 1,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 1.92,
+   "gen_s": 3.2,
+   "heard": "with weights on my ankles.",
+   "sim": 0.935,
+   "f0": 141.1,
+   "wps": 2.6,
+   "start": 2.52
+  },
+  {
+   "p": 2,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 3.52,
+   "gen_s": 5.4,
+   "heard": "I'm 18. I want to be the best in the world.",
+   "sim": 0.965,
+   "f0": 159.8,
+   "wps": 3.12,
+   "start": 4.5
+  },
+  {
+   "p": 3,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 3.84,
+   "gen_s": 5.9,
+   "heard": "My teammates race me. I run like a fridge.",
+   "sim": 0.961,
+   "f0": 150.4,
+   "wps": 2.34,
+   "start": 7.65
+  },
+  {
+   "p": 4,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 4.64,
+   "gen_s": 6.9,
+   "heard": "Last place best in the world you'll be sold by Christmas",
+   "sim": 0.954,
+   "f0": 151.2,
+   "wps": 2.37,
+   "start": 11.37
+  },
+  {
+   "p": 5,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 2.08,
+   "gen_s": 3.4,
+   "heard": "Then something weird happens.",
+   "sim": 0.96,
+   "f0": 150.5,
+   "wps": 1.92,
+   "start": 15.95
+  },
+  {
+   "p": 6,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 0.857,
+   "dur": 2.72,
+   "gen_s": 4.3,
+   "heard": "Waits off, my legs feel like feathers.",
+   "sim": 0.923,
+   "f0": 191.2,
+   "wps": 2.57,
+   "start": 17.69
+  },
+  {
+   "p": 7,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 4.0,
+   "gen_s": 6.0,
+   "heard": "Years later, a Champions League semi-final at Arsenal.",
+   "sim": 0.939,
+   "f0": 159.0,
+   "wps": 2.0,
+   "start": 20.68
+  },
+  {
+   "p": 8,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 3.36,
+   "gen_s": 5.2,
+   "heard": "The ball drops. I backheel it and I run.",
+   "sim": 0.935,
+   "f0": 140.1,
+   "wps": 2.68,
+   "start": 24.38
+  },
+  {
+   "p": 9,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 3.84,
+   "gen_s": 5.8,
+   "heard": "Arsenal chase me. This time, I win the race.",
+   "sim": 0.979,
+   "f0": 157.4,
+   "wps": 2.34,
+   "start": 27.72
+  },
+  {
+   "p": 10,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 1.92,
+   "gen_s": 3.2,
+   "heard": "and sweep it into the net.",
+   "sim": 0.938,
+   "f0": 149.2,
+   "wps": 3.12,
+   "start": 31.39
+  },
+  {
+   "p": 11,
+   "speaker": "narrator",
+   "takes": 1,
+   "t": 0,
+   "match": 1.0,
+   "dur": 2.08,
+   "gen_s": 3.4,
+   "heard": "The last race ended in the mud.",
+   "sim": 0.934,
+   "f0": 139.5,
+   "wps": 3.37,
+   "start": 33.23
+  }
+ ],
+ "by_speaker": {
+  "narrator": {
+   "n": 12,
+   "sim_min": 0.919,
+   "sim_median": 0.9384999999999999,
+   "f0_median": 150.85
+  }
+ },
+ "stats": {
+  "sim_min": 0.919,
+  "sim_median": 0.9384999999999999,
+  "f0_median": 150.85,
+  "f0_range": [
+   139.5,
+   191.2
+  ],
+  "wps_median": 2.585,
+  "wps_range": [
+   1.92,
+   3.37
+  ],
+  "match_min": 0.857,
+  "retakes": 0,
+  "rtf": 2.22
+ },
+ "seconds_total": 243
+}

@@ -1,0 +1,102 @@
+pip --no-deps voxcpm==2.0.3 -> 
+pip transformers==4.57.3 accelerate==1.12.0 einops inflect wetext regex pydantic safetensors l -> sets<4,>=3, but you have datasets 4.8.5 which is incompatible.
+gradio-client 2.7.2 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+gradio 6.30.0 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+diffusers 0.42.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.
+
+device Tesla T4
+--- worker rc=0 (187s)
+take 0 0 1.0 2.56 24.9
+take 1 0 1.0 1.92 3.2
+take 2 0 1.0 3.52 5.4
+take 3 0 1.0 3.84 5.9
+take 4 0 1.0 4.64 6.9
+take 5 0 1.0 2.08 3.4
+take 6 0 0.857 2.72 4.3
+take 7 0 1.0 4.0 6.0
+take 8 0 1.0 3.36 5.2
+take 9 0 1.0 3.84 5.8
+take 10 0 1.0 1.92 3.2
+take 11 0 1.0 2.08 3.4
+
+6,  4.52it/s]
+ 15%|█▍        | 13/88 [00:02<00:16,  4.53it/s]
+ 16%|█▌        | 14/88 [00:03<00:16,  4.53it/s]
+ 17%|█▋        | 15/88 [00:03<00:16,  4.38it/s]
+ 18%|█▊        | 16/88 [00:03<00:16,  4.41it/s]
+ 19%|█▉        | 17/88 [00:03<00:15,  4.44it/s]
+ 20%|██        | 18/88 [00:04<00:15,  4.46it/s]
+ 22%|██▏       | 19/88 [00:04<00:15,  4.46it/s]
+ 23%|██▎       | 20/88 [00:04<00:15,  4.48it/s]
+ 23%|██▎       | 20/88 [00:04<00:15,  4.28it/s]
+
+  0%|          | 0/82 [00:00<?, ?it/s]
+  1%|          | 1/82 [00:00<00:25,  3.13it/s]
+  2%|▏         | 2/82 [00:00<00:20,  3.85it/s]
+  4%|▎         | 3/82 [00:00<00:19,  4.13it/s]
+  5%|▍         | 4/82 [00:00<00:18,  4.29it/s]
+  6%|▌         | 5/82 [00:01<00:17,  4.38it/s]
+  7%|▋         | 6/82 [00:01<00:17,  4.43it/s]
+  9%|▊         | 7/82 [00:01<00:16,  4.46it/s]
+ 10%|▉         | 8/82 [00:01<00:16,  4.48it/s]
+ 11%|█         | 9/82 [00:02<00:16,  4.47it/s]
+ 12%|█▏        | 10/82 [00:02<00:16,  4.49it/s]
+ 13%|█▎        | 11/82 [00:02<00:15,  4.50it/s]
+ 15%|█▍        | 12/82 [00:02<00:15,  4.48it/s]
+ 16%|█▌        | 13/82 [00:02<00:15,  4.50it/s]
+ 17%|█▋        | 14/82 [00:03<00:15,  4.49it/s]
+ 18%|█▊        | 15/82 [00:03<00:14,  4.50it/s]
+ 20%|█▉        | 16/82 [00:03<00:14,  4.51it/s]
+ 21%|██        | 17/82 [00:03<00:14,  4.51it/s]
+ 22%|██▏       | 18/82 [00:04<00:14,  4.52it/s]
+ 23%|██▎       | 19/82 [00:04<00:13,  4.52it/s]
+ 24%|██▍       | 20/82 [00:04<00:13,  4.53it/s]
+ 26%|██▌       | 21/82 [00:04<00:13,  4.54it/s]
+ 27%|██▋       | 22/82 [00:04<00:13,  4.54it/s]
+ 28%|██▊       | 23/82 [00:05<00:13,  4.52it/s]
+ 28%|██▊       | 23/82 [00:05<00:13,  4.34it/s]
+
+  0%|          | 0/52 [00:00<?, ?it/s]
+  2%|▏         | 1/52 [00:00<00:16,  3.08it/s]
+  4%|▍         | 2/52 [00:00<00:13,  3.80it/s]
+  6%|▌         | 3/52 [00:00<00:11,  4.11it/s]
+  8%|▊         | 4/52 [00:00<00:11,  4.27it/s]
+ 10%|▉         | 5/52 [00:01<00:10,  4.37it/s]
+ 12%|█▏        | 6/52 [00:01<00:10,  4.38it/s]
+ 13%|█▎        | 7/52 [00:01<00:10,  4.31it/s]
+ 15%|█▌        | 8/52 [00:01<00:10,  4.38it/s]
+ 17%|█▋        | 9/52 [00:02<00:09,  4.43it/s]
+ 19%|█▉        | 10/52 [00:02<00:09,  4.44it/s]
+ 21%|██        | 11/52 [00:02<00:09,  4.48it/s]
+ 21%|██        | 11/52 [00:02<00:09,  4.11it/s]
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+
+  0%|          | 0/58 [00:00<?, ?it/s]
+  2%|▏         | 1/58 [00:00<00:18,  3.09it/s]
+  3%|▎         | 2/58 [00:00<00:14,  3.80it/s]
+  5%|▌         | 3/58 [00:00<00:13,  4.10it/s]
+  7%|▋         | 4/58 [00:00<00:12,  4.25it/s]
+  9%|▊         | 5/58 [00:01<00:12,  4.35it/s]
+ 10%|█         | 6/58 [00:01<00:11,  4.40it/s]
+ 12%|█▏        | 7/58 [00:01<00:11,  4.44it/s]
+ 14%|█▍        | 8/58 [00:01<00:11,  4.46it/s]
+ 16%|█▌        | 9/58 [00:02<00:10,  4.48it/s]
+ 17%|█▋        | 10/58 [00:02<00:10,  4.49it/s]
+ 19%|█▉        | 11/58 [00:02<00:10,  4.51it/s]
+ 21%|██        | 12/58 [00:02<00:10,  4.52it/s]
+ 21%|██        | 12/58 [00:02<00:11,  4.17it/s]
+
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796346213.613251       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+/usr/local/lib/python3.13/dist-packages/torch/nn/functional.py:6409: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
+  key_padding_mask = _canonical_mask(
+/usr/local/lib/python3.13/dist-packages/torch/nn/functional.py:6409: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
+  key_padding_mask = _canonical_mask(
+done {"sim_min": 0.919, "sim_median": 0.9384999999999999, "f0_median": 150.85, "f0_range": [139.5, 191.2], "wps_median": 2.585, "wps_range": [1.92, 3.37], "match_min": 0.857, "retakes": 0, "rtf": 2.22} 35.0 s
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 328105 bytes to __results__.html

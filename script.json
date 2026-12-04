@@ -1,0 +1,24 @@
+{
+ "note": "0007 J (Ronaldo ankle weights), locked script J_ankle_v6 (first person), 4 Dec 2026. Voice cast 6 (the narrator). No hype lines.",
+ "paragraphs": [
+  "This is me, face down in the mud.",
+  "With weights on my ankles.",
+  "I'm eighteen. I want to be the best in the world.",
+  "My teammates race me. I run like a fridge.",
+  "Last place. \"Best in the world? You'll be sold by Christmas.\"",
+  "Then something weird happens.",
+  "Weights off, my legs feel like feathers.",
+  "Years later: a Champions League semi-final at Arsenal.",
+  "The ball drops. I backheel it, and I run.",
+  "Arsenal chase me. This time, I win the race,",
+  "and sweep it into the net.",
+  "The last race ended in the mud."
+ ],
+ "hype_lines": [],
+ "gap_s": 0.3,
+ "max_takes": 3,
+ "retake_below": 0.85,
+ "sources": [
+  "claude/0007-J-v6-draft.md"
+ ]
+}
