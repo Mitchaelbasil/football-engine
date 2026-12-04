@@ -48,7 +48,7 @@ def main():
         cfg = json.loads((a.script or (HERE / "long_script.json")).read_text())
         repo, sha = os.environ.get("GITHUB_REPOSITORY", "Mitchaelbasil/football-engine"), os.environ.get("GITHUB_SHA", "main")
         raw = f"https://raw.githubusercontent.com/{repo}/{sha}/0008/voice"
-        refs = {"narrator": f"{raw}/narrator_ref.flac"}
+        refs = {"narrator": f"{raw}/{cfg.get('narrator_ref', 'narrator_ref.flac')}"}  # a script can swap the voice (e.g. taunt_ref.flac)
         if cfg.get("hype_lines"):
             refs["hype"] = f"{raw}/hype_ref.flac"
         code = (HERE / "kernel_long.py").read_text().replace("__CFG__", json.dumps(cfg)).replace("__REFS__", json.dumps(refs))

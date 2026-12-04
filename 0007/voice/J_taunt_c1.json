@@ -1,0 +1,14 @@
+{
+ "note": "0007 J v6: the line-5 taunt in a second voice (older, mocking teammate). Cast 1 reference (gravelly 60s, cheeky). Spliced over the narrator's quote in the J mix.",
+ "narrator_ref": "taunt_ref.flac",
+ "paragraphs": [
+  "Best in the world? Heh. You'll be sold by Christmas."
+ ],
+ "hype_lines": [],
+ "gap_s": 0.3,
+ "max_takes": 3,
+ "retake_below": 0.85,
+ "sources": [
+  "claude/0007-J-v7-status.md"
+ ]
+}
