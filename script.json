@@ -1,0 +1,27 @@
+{
+ "note": "0007 K 'Take The Shot' (Green Lock), locked 6 Dec 2026. Voice cast 6 (the narrator), signature treatment applied later in the mix. Quoted lines are Mitchael's recordings spliced in: after para 7 (Tiago 1), after para 12 (Tiago 2), after para 14 (Coach 4 then Coach 5), after para 17 (Tiago 3).",
+ "paragraphs": [
+  "My best friend could score from thirty yards, but refused to do it.",
+  "At Green Lock, the best boy gets the seven. The rest, the night bus.",
+  "I dragged my bag through the gate with Tiago and one pact.",
+  "If one of us got the bus, the other got on too.",
+  "Cold showers. Bunk beds. Rice so bad the bus started to look tempting.",
+  "Every Friday, a name was read. Nobody finished their dinner that night.",
+  "Every game, Tiago passed to me.",
+  "Every night, he taped his ankle. Every night, he packed his bag.",
+  "Forty boys came. By winter, twenty. By spring, eight.",
+  "The bus took my bunkmate. Then our captain. Then it was just us.",
+  "Final trial. First to score gets the seven. Last minute, the ball fell to Tiago. Open goal.",
+  "He looked at the goal. Then at me.",
+  "I scored. I got the seven. Tiago got the bus.",
+  "The coach grabbed my arm.",
+  "The bus doors closed. I stayed. I broke our pact.",
+  "Every time I see an open goal, I hear him.",
+  "He never took his."
+ ],
+ "hype_lines": [],
+ "gap_s": 0.3,
+ "max_takes": 3,
+ "retake_below": 0.85,
+ "sources": ["claude/0007-K-plan.md"]
+}
